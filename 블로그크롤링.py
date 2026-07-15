@@ -11,7 +11,7 @@ from bs4 import BeautifulSoup
 
 
 current_dir = os.path.dirname(os.path.abspath(__file__))
-CREDS_FILE = os.path.join(current_dir, 'naver-blog-crawling-239b48d09cf6.json')
+CREDS_FILE = os.path.join(current_dir, 'google_creds.json')
 
 scopes = [
     'https://www.googleapis.com/auth/spreadsheets',
