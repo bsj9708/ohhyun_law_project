@@ -1,0 +1,6 @@
+naver-blog-crawling-239b48d09cf6.json
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
